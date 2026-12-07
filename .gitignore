@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/
+*.pkl
+*.log
+mlflow.db
+data/model_data.parquet
+.dvc/config.local
+.env
+model_data.parquet
+venv
+venv/*

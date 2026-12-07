@@ -1,0 +1,32 @@
+{
+  "data": {
+    "features_path": "data/features.parquet",
+    "churn_path": "data/churn_truth.csv"
+  },
+  "preprocessing": {
+    "test_size": 0.4,
+    "val_size": 0.5,
+    "random_state": 42
+  },
+  "model": {
+    "n_estimators": 100,
+    "max_depth": 10,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "artifacts": {
+    "model_dir": "artifacts/model_6.2",
+    "model_name": "best_model.pkl",
+    "scaler_name": "scaler.pkl",
+    "features_name": "features.json",
+    "metrics_name": "metrics.json",
+    "mlflow_db": "artifacts/mlflow.db",
+    "log_file": "artifacts/pipeline_6.2.log"
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(levelname)s - %(message)s"
+  }
+}
